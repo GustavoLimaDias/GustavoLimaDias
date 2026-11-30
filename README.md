@@ -73,6 +73,11 @@ I am recognized for fast learning, adaptability, teamwork, and problem-solving.
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,js,react,nodejs,python,java,html,css,c,cpp,cs,dotnet,fastapi,postgres,mysql,git,github,gitlab,aws,cloudflare,bash,powershell,postman,vscode" />
 </p>
+<p align="center">
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
+  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenAI-412991?style=for-the-badge" />
+</p>
 
 ---
 
